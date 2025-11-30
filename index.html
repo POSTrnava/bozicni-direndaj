@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Božični bazar — Sprehajalne naloge</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; color:#222}
+    body{margin:0;padding:18px;background:linear-gradient(180deg,#fff,#f6f9ff);min-height:100vh;}
+    .card{background:white;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 6px 18px rgba(20,30,60,.08)}
+    h1{font-size:20px;margin:0 0 6px}
+    p.lead{margin:0;color:#555}
+    .task-title{font-weight:700;margin-bottom:8px}
+    .choices button{display:block;width:100%;text-align:left;padding:10px;border-radius:8px;border:1px solid #eef;margin:6px 0;background:#fafcff}
+    .small{font-size:13px;color:#666}
+    .ok{color:green;font-weight:700}
+    .fun{color:#a22}
+    .center{text-align:center}
+    footer{font-size:13px;color:#666;margin-top:14px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:10px;border:0;background:#2563eb;color:white;font-weight:600;text-decoration:none}
+    .muted{color:#888;font-size:13px}
+    .done{background:#e6ffef;border:1px solid #c7f0d6;padding:10px;border-radius:8px;margin-top:8px}
+    .tiny{font-size:12px}
+  </style>
+  <style>
+    /* Animirane snežinke */
+    .snowflake {
+      position: fixed;
+      top: -10px;
+      color: #ffffffaa;
+      font-size: 18px;
+      pointer-events: none;
+      animation: fall 8s linear infinite;
+    }
+    @keyframes fall {
+      0% { transform: translateY(-10vh) translateX(0); opacity:1; }
+      100% { transform: translateY(100vh) translateX(20px); opacity:0; }
+    }
+  </style>
+</head>
+<body>
+  ">Prisrčno pozdravljeni! Škrati vas pozdravljajo in prosijo, da danes postanete pravi Božičkovi pomočniki. Pred vami so tri kratke, zabavne in humorne naloge za ogrevanje pred sprehodom.</p>
+  </div>
+  <div class="card" style="animation: fadeIn 1.2s ease-out; background: linear-gradient(135deg,#fff9f4,#ffe9e9);">
+    <h1 style="font-family:'Trebuchet MS',sans-serif; color:#b8002e; text-align:center;">Lepo pozdravljen!</h1>
+    <p class="lead" style="font-size:17px; text-align:center; color:#643;">Danes bodo škratje potrebovali veliko tvoje pomoči. Si jim pripravljen pomagati?<br>Naj se čarobni sprehod v okolici šole začne! ✨</p>
+  </div>
+  <style>
+    @keyframes fadeIn { from{opacity:0; transform:translateY(10px);} to{opacity:1; transform:translateY(0);} }
+    @keyframes twinkle { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
+    body{background:linear-gradient(180deg,#fffafa,#fff4f4); font-family:'Fredoka', sans-serif;}
+  </style>
+  <div style="position:fixed; top:10px; right:10px; font-size:26px; animation:twinkle 2s infinite;">❄️</div>
+  <div style="position:fixed; top:50px; left:10px; font-size:22px; animation:twinkle 2.5s infinite;">⭐</div>
+
+  <!-- NALOGA 1 -->
+  <div style="font-size:28px; text-align:center; margin-top:10px; animation:twinkle 2s infinite;">🧝‍♂️</div>
+  <div id="task1" class="card">
+    <div class="task-title">1) Božičkov skriti predmet — izberi eno</div>
+    <div class="small">Božiček je med pripravami izgubil en predmet nekje okoli šole. Kateri predmet bi najverjetneje našli med sprehodom? Izberite enega (brez pravega ali napačnega — gre za zabavo!).</div>
+    <div class="choices">
+      <button data-answer="1">🎁 Darilo, ki je padlo iz sani</button>
+      <button data-answer="2">🧤 Rdeča rokavica (od škrata)</button>
+      <button data-answer="3">🪵 Košček veje, ki ga je "poglodal" jelenček</button>
+      <button data-answer="4">☕ Skodelica kakava</button>
+    </div>
+    <div id="resp1" class="tiny"></div>
+  </div>
+
+  <!-- NALOGA 2 -->
+  <div style="font-size:28px; text-align:center; margin-top:10px; animation:twinkle 2s infinite;">🧝‍♀️</div>
+  <div id="task2" class="card">
+    <div class="task-title">2) Hitri božični kviz — eno vprašanje</div>
+    <div class="small">Izberite en odgovor — to je mini-igra za nasmeh.</div>
+    <div style="margin-top:8px"> <strong>Kdo je najbolj glasen v božični delavnici?</strong></div>
+    <div class="choices">
+      <button data-q2="1">❄️ Snežinke (ker šuštijo?)</button>
+      <button data-q2="2">🧝‍♂️ Škratje (ker se prepirajo, kdo dela najboljše piškote)</button>
+      <button data-q2="3">🦌 Jelenčki (ker navijajo tekme vlečenja sani)</button>
+      <button data-q2="4">🎅 Božiček (ko poskuša obleči preozke božične hlače)</button>
+    </div>
+    <div id="resp2" class="tiny"></div>
+  </div>
+
+  <!-- NALOGA 3 -->
+  <div style="font-size:28px; text-align:center; margin-top:10px; animation:twinkle 2s infinite;">🧝</div>
+  <div id="task3" class="card">
+    <div class="task-title">3) Božična naloga gibanja — naredite in označite</div>
+    <div class="small">Naredite kratek, zabaven gib: ne zahtevamo fotografije, le potrdilo, da ste opravili nalogo.</div>
+    <ol>
+      <li>3× zamahnite z rokami kot snežni angel (lahko stoje)</li>
+      <li>1× zamijavkajte kot radovedna mačka, ki vidi božično ribico</li>
+      <li>1× pozvonite z "nevidnim zvončkom" — ting-ling!</li>
+    </ol>
+    <button id="mark3" class="btn">Označi opravljeno</button>
+    <div id="resp3" class="done" style="display:none">Super — oznaka je zabeležena. Nasmehnite se mimoidočim — to je del čarovnije!</div>
+  </div>
+
+  <div class="card center">
+    <div class="muted tiny">Po reševanju vseh treh nalog lahko starš klikne gumb <strong>Pripravljeno za začetek</strong> in potrdi, da so pripravljeni na pohod.</div>
+    <div style="margin-top:10px">
+      <button id="doneAll" class="btn">Pripravljeno za začetek</button>
+      <div id="finalMsg" style="margin-top:10px" class="tiny"></div>
+      <div id="celebrate" style="display:none; text-align:center; margin-top:15px; font-size:30px; animation:fadeIn 1.5s ease-out;">🎉✨🎄✨🎉</div>
+    </div>
+  </div>
+
+  <footer class="center">
+    <div class="muted">Avtor: učiteljice božičnega bazarja • Aplikacija je zasnovana za kratke, humorne naloge med sprehodom.</div>
+  </footer>
+
+<script>
+  // Preprosta logika — vse deluje lokalno v brskalniku, brez shranjevanja v strežnik.
+  document.querySelectorAll('[data-answer]').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      const resp = document.getElementById('resp1');
+      const chosen = e.currentTarget.textContent.trim();
+      resp.innerHTML = '<strong class="ok">Hura!</strong> Izbrali ste: '+escapeHtml(chosen)+" — Božiček je zelo hvaležen! 🎅";
+    })
+  })
+
+  document.querySelectorAll('[data-q2]').forEach(btn=>{
+    btn.addEventListener('click',e=>{
+      const resp = document.getElementById('resp2');
+      const chosen = e.currentTarget.textContent.trim();
+      resp.innerHTML = '<strong class="fun">Super izbor!</strong> Izbrali ste: '+escapeHtml(chosen)+" — delavnica plapola od smeha!";
+    })
+  })
+
+  document.getElementById('mark3').addEventListener('click', ()=>{
+    document.getElementById('resp3').style.display = 'block';
+    document.getElementById('mark3').textContent = 'Označeno ✔';
+    document.getElementById('mark3').disabled = true;
+  })
+
+  document.getElementById('doneAll').addEventListener('click', ()=>{
+    const r1 = document.getElementById('resp1').textContent.trim() !== '';
+    const r2 = document.getElementById('resp2').textContent.trim() !== '';
+    const r3 = document.getElementById('resp3').style.display === 'block';
+    const fm = document.getElementById('finalMsg');
+    const cel = document.getElementById('celebrate');
+    if(r1 && r2 && r3){
+      fm.innerHTML = '<span class="ok">Vse opravljeno!</span> Uživajte na pohodu — naj bo čarobno. 🎄';
+      cel.style.display = 'block';
+    } else {
+      fm.innerHTML = '<span class="muted">Rešite vse tri naloge — nato poskusite ponovno.</span>';
+      cel.style.display = 'none';
+    }
+  })
+
+  function escapeHtml(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+</script>
+  <!-- Snežinke -->
+  <script>
+    function createSnowflake(){
+      const snow = document.createElement('div');
+      snow.classList.add('snowflake');
+      snow.textContent = '❄';
+      snow.style.left = Math.random()*100 + 'vw';
+      snow.style.animationDuration = (6 + Math.random()*5) + 's';
+      document.body.appendChild(snow);
+      setTimeout(()=> snow.remove(), 11000);
+    }
+    setInterval(createSnowflake, 450);
+  </script>
+
+  <footer style="text-align:center; margin-top:20px; font-size:13px; color:#666;">
+    <p>Spletna povezava do nalog: <br><strong>https://postrnava.github.io/bozicni-direndaj/</strong></p>
+  </footer>
+</body>
+</html>
